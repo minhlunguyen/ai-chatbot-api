@@ -1,0 +1,3 @@
+export enum REDIS_CHANNELS {
+  TEST = 'DIRECT_LINE_TEST',
+}
