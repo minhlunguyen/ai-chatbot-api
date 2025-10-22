@@ -1,8 +1,8 @@
 {
-  "name": "directline-websocket-api",
+  "name": "ai-chatbot-api",
   "private": false,
   "version": "1.0.0",
-  "description": "A NestJS-based DirectLine WebSocket API for chatbot communication",
+  "description": "A NestJS-based WebSocket API for AI chatbot communication",
   "license": "MIT",
   "scripts": {
     "prepare": "husky",

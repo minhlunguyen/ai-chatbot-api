@@ -40,7 +40,7 @@ export class ConnectionManagerServiceV2 implements OnModuleInit {
     private readonly appConfigService: AppConfigService,
     private readonly conversationService: ConversationService,
   ) {
-    this.savedMessageType = this.appConfigService.faiSavedMessageType;
+    this.savedMessageType = this.appConfigService.aiSavedMessageType;
   }
 
   async onModuleInit() {
@@ -48,7 +48,7 @@ export class ConnectionManagerServiceV2 implements OnModuleInit {
     this.connectionManageConfig = defaultConfig;
     try {
       const configStr = await this.redisService.get(
-        this.appConfigService.faiConnectionConfigKey,
+        this.appConfigService.aiConnectionConfigKey,
       );
       if (configStr) {
         const parsed = JSON.parse(configStr);
@@ -226,7 +226,7 @@ export class ConnectionManagerServiceV2 implements OnModuleInit {
 
     try {
       const configStr = await this.redisService.get(
-        this.appConfigService.faiConnectionConfigKey,
+        this.appConfigService.aiConnectionConfigKey,
       );
       if (configStr) {
         const parsed = JSON.parse(configStr);

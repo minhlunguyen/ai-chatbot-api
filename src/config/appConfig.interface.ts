@@ -27,8 +27,8 @@ export interface IAppConfig {
 
   conversationIdPrefix: string;
   connectionManageConfig: IConnectionManageConfig;
-  faiConnectionConfigKey: string;
-  faiSavedMessageType: string[];
+  aiConnectionConfigKey: string;
+  aiSavedMessageType: string[];
 
   hostnameHeader: string;
   streamPath: string;

@@ -1,6 +1,6 @@
-# DirectLine WebSocket API
+# AI Chatbot API
 
-A robust NestJS-based WebSocket API that implements the Microsoft Bot Framework DirectLine protocol for real-time chatbot communication. This API provides WebSocket support, Server-Sent Events (SSE), and RESTful endpoints for seamless bot integration.
+A robust NestJS-based WebSocket API for AI chatbot communication. This API provides WebSocket support, Server-Sent Events (SSE), and RESTful endpoints for seamless bot integration with real-time messaging capabilities.
 
 ## Features
 
@@ -54,24 +54,24 @@ cp .env.example .env
 4. Configure your environment variables in `.env`:
 ```env
 # Application Configuration
-APP_NAME=directline-websocket-api
+APP_NAME=ai-chatbot-api
 PORT=3000
 ENV=local
 
 # Database Configuration
 MONGODB_CONNECTION_STRING=mongodb://localhost:27017
-MONGODB_DATABASE_NAME=directline_db
+MONGODB_DATABASE_NAME=chatbot_db
 
 # Redis Configuration
-FAI_REDIS_HOST=localhost
-FAI_REDIS_PORT=6379
-FAI_REDIS_PASSWORD=
-FAI_REDIS_DB=0
+AI_REDIS_HOST=localhost
+AI_REDIS_PORT=6379
+AI_REDIS_PASSWORD=
+AI_REDIS_DB=0
 
 # JWT Configuration
 JWT_SECRET_KEY=your-secret-key-here
 JWT_EXPIRES_IN=3600
-JWT_ISSUER=directline-api
+JWT_ISSUER=chatbot-api
 JWT_AUDIENCE=web-client
 ```
 
@@ -139,10 +139,10 @@ The WebSocket endpoint follows the DirectLine protocol:
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `APP_NAME` | Application name | `directline-websocket-api` |
+| `APP_NAME` | Application name | `ai-chatbot-api` |
 | `PORT` | Server port | `3000` |
 | `MONGODB_CONNECTION_STRING` | MongoDB connection string | `mongodb://localhost:27017` |
-| `FAI_REDIS_HOST` | Redis host | `localhost` |
+| `AI_REDIS_HOST` | Redis host | `localhost` |
 | `JWT_SECRET_KEY` | JWT secret key | `your-secret-key-here` |
 | `API_PREFIX` | Global API prefix | (empty) |
 

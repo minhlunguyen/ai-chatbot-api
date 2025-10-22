@@ -113,12 +113,12 @@ export class AppConfigService implements IAppConfig {
     return this.configService.get<string>('redisChannelForm');
   }
 
-  get faiConnectionConfigKey(): string {
-    return this.configService.get<string>('faiConnectionConfigKey');
+  get aiConnectionConfigKey(): string {
+    return this.configService.get<string>('aiConnectionConfigKey');
   }
 
-  get faiSavedMessageType(): string[] {
-    return this.configService.get<string[]>('faiSavedMessageType');
+  get aiSavedMessageType(): string[] {
+    return this.configService.get<string[]>('aiSavedMessageType');
   }
   get guardrailRole(): string {
     return this.configService.get<string>('guardrailRole');

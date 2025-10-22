@@ -1,5 +1,5 @@
 apps:
-  - name: directline-websocket-api
+  - name: ai-chatbot-api
     script: dist/main.js
     instances: 1
     autorestart: true

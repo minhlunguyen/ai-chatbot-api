@@ -28,7 +28,7 @@ export class ConnectionManagerService {
     private readonly appConfigService: AppConfigService,
     private readonly conversationService: ConversationService,
   ) {
-    this.savedMessageType = appConfigService.faiSavedMessageType;
+    this.savedMessageType = appConfigService.aiSavedMessageType;
   }
 
   async register(conversationId: string, ws: WebSocket): Promise<void> {
